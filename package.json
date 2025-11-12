@@ -15,8 +15,8 @@
     "author": "Valentin Bercot",
     "license": "MIT",
     "dependencies": {
-        "replace": "^1.0.1",
-        "standard-version": "^4.4.0"
+        "replace": "^1.2.2",
+        "standard-version": "^9.5.0"
     },
     "standard-version": {
         "skip": {
